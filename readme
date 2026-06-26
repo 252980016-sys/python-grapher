@@ -1,0 +1,31 @@
+# Real-Time Interactive Graphing Calculator
+
+A sleek, desktop graphing calculator built with Python that visualizes mathematical equations in real-time. This project handles advanced mathematical expressions, dynamic variables via sliders, and custom dark-theme rendering.
+
+## The Story Behind the Project
+During my second semester of university, my algebra professor shared a piece of advice that stuck with me: *"The easiest way to master mathematics is to visualize what your mind gets."* He showed us a visualization tool that brought abstract concepts to life. Inspired by that philosophy of learning through intuition rather than rote memorization, I built this application from scratch.
+
+---
+
+##  Features
+- **Live Equation Evaluation:** Type standard mathematical functions (`sin(x)`, `x**2`, `sqrt(x)`, etc.) and watch them render dynamically.
+- **Interactive Parameter Sliders:** Incorporate variables `a` and `b` into your formulas (e.g., `a * sin(x) + b`) and use real-time sliders to manipulate amplitude, frequency, or shifts instantly.
+- **Smart Math Engine:** Built on top of NumPy vectorization to handle 1,000+ coordinates instantly. Includes automated masking for mathematical anomalies like vertical asymptotes (`tan(x)`) or invalid domains (`log(x)` on negative numbers).
+- **Performance Optimized (Debouncing):** Features a built-in user input timer that waits for typing pauses before recalculating, preventing interface lag.
+- **Sleek UI:** Custom dark-themed user interface styled with Qt Style Sheets (QSS).
+
+---
+
+##  Tech Stack
+- **Language:** Python 3
+- **GUI Framework:** PyQt6
+- **Plotting Engine:** Matplotlib
+- **Mathematical Processing:** NumPy
+
+---
+
+##  Installation & Setup
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/252980016@gift.edu.pk/python-grapher.git](https://github.com/252980016@gift.edu.pk/python-grapher.git)
+   cd python-grapher
